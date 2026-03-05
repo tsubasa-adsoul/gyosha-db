@@ -37,10 +37,20 @@ queryClient.getMutationCache().subscribe(event => {
   }
 });
 
+// API URLを環境に応じて切り替え
+const getApiUrl = () => {
+  // 本番環境の場合
+  if (import.meta.env.PROD) {
+    return 'https://gyosha-db-api.onrender.com';
+  }
+  // 開発環境（相対パス）
+  return '';
+};
+
 const trpcClient = trpc.createClient({
   links: [
     httpBatchLink({
-      url: "/api/trpc",
+      url: `${getApiUrl()}/api/trpc`,
       transformer: superjson,
       fetch(input, init) {
         return globalThis.fetch(input, {
