@@ -1,0 +1,85 @@
+/* Swiper カスタムスタイル */
+.ranking-carousel {
+  padding-bottom: 70px;
+}
+
+/* 矢印ボタンを下部中央に配置 */
+.ranking-carousel .swiper-button-next,
+.ranking-carousel .swiper-button-prev {
+  top: auto !important;
+  bottom: 15px !important;
+  width: 48px !important;
+  height: 48px !important;
+  background: white !important;
+  border: 2px solid #ccc !important;
+  border-radius: 50% !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15) !important;
+  transition: all 0.2s ease !important;
+  margin-top: 0 !important;
+}
+
+/* SVGアイコンの色とサイズ */
+.ranking-carousel .swiper-button-next svg,
+.ranking-carousel .swiper-button-prev svg {
+  fill: #333 !important;
+  width: 14px !important;
+  height: 14px !important;
+}
+
+/* ボタンの位置調整（離す） */
+.ranking-carousel .swiper-button-prev {
+  left: calc(50% - 150px) !important;
+}
+
+.ranking-carousel .swiper-button-next {
+  right: calc(50% - 150px) !important;
+}
+
+.ranking-carousel .swiper-button-next:hover,
+.ranking-carousel .swiper-button-prev:hover {
+  background: #f8f8f8 !important;
+  border-color: #666 !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25) !important;
+  transform: scale(1.08) !important;
+}
+
+.ranking-carousel .swiper-button-next:hover svg,
+.ranking-carousel .swiper-button-prev:hover svg {
+  fill: #000 !important;
+}
+
+.ranking-carousel .swiper-button-disabled {
+  opacity: 0.25 !important;
+  cursor: not-allowed !important;
+}
+
+/* ページネーションを中央に */
+.ranking-carousel .swiper-pagination {
+  bottom: 27px !important;
+}
+
+.ranking-carousel .swiper-pagination-bullet {
+  width: 10px !important;
+  height: 10px !important;
+  background: #bbb !important;
+  opacity: 1 !important;
+  margin: 0 6px !important;
+  transition: all 0.3s ease !important;
+}
+
+.ranking-carousel .swiper-pagination-bullet-active {
+  background: #333 !important;
+  width: 28px !important;
+  border-radius: 5px !important;
+}
+
+/* カードのスタイル調整 */
+.ranking-carousel .swiper-slide > a > div {
+  border-color: #e0e0e0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.ranking-carousel .swiper-slide > a > div:hover {
+  border-color: hsl(var(--primary)) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}

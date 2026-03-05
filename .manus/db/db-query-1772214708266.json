@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE providers ADD COLUMN companyInfo text; ALTER TABLE providers ADD COLUMN tableData text;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute ALTER TABLE providers ADD COLUMN companyInfo text; ALTER TABLE providers ADD COLUMN tableData text;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 2190
+}

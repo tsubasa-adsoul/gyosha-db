@@ -1,0 +1,30 @@
+{
+  "query": "SELECT affiliationTag, COUNT(*) as count FROM providers WHERE affiliationTag IS NOT NULL GROUP BY affiliationTag;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT affiliationTag, COUNT(*) as count FROM providers WHERE affiliationTag IS NOT NULL GROUP BY affiliationTag;",
+  "rows": [
+    {
+      "affiliationTag": "A",
+      "count": "1"
+    },
+    {
+      "affiliationTag": "E",
+      "count": "1"
+    },
+    {
+      "affiliationTag": "C",
+      "count": "1"
+    },
+    {
+      "affiliationTag": "B",
+      "count": "1"
+    },
+    {
+      "affiliationTag": "D",
+      "count": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "affiliationTag\tcount\nA\t1\nE\t1\nC\t1\nB\t1\nD\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1619
+}

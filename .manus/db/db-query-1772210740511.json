@@ -1,0 +1,196 @@
+{
+  "query": "SELECT id, name, category, isActive FROM providers;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT id, name, category, isActive FROM providers;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "ROCKY-ロッキー-",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "2",
+      "name": "たまご",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "3",
+      "name": "チケリア",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "4",
+      "name": "パンダ",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "5",
+      "name": "チケットバディ",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "6",
+      "name": "買取フェアリー",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "7",
+      "name": "チケット縁-えにし-",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "8",
+      "name": "買取コンチ",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "9",
+      "name": "アーリーチケット",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "10",
+      "name": "ユニコーン",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "11",
+      "name": "フォレスト-FOREST-",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "12",
+      "name": "バイチケ",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "13",
+      "name": "タートルチケット",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "14",
+      "name": "リセチケット",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "15",
+      "name": "チケットセンター",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "16",
+      "name": "SHEEP TICKET-シープチケット-",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "17",
+      "name": "和光クレジット",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "18",
+      "name": "クイックマネープラス",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "19",
+      "name": "即金キンタロウ",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "20",
+      "name": "キャッツマネー",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "21",
+      "name": "エニタイム",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "22",
+      "name": "ユーウォレット",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "23",
+      "name": "オレンジチケット",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "24",
+      "name": "プレミアム",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "25",
+      "name": "オンラインキャッシュ",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "26",
+      "name": "いいねクレジット",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "30001",
+      "name": "先払い買取業者A",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "30002",
+      "name": "先払い買取業者B",
+      "category": "sakibarai",
+      "isActive": "1"
+    },
+    {
+      "id": "30003",
+      "name": "現金化業者A",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "30004",
+      "name": "現金化業者B",
+      "category": "credit_card",
+      "isActive": "1"
+    },
+    {
+      "id": "30005",
+      "name": "先払い買取業者C",
+      "category": "sakibarai",
+      "isActive": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcategory\tisActive\n1\tROCKY-ロッキー-\tsakibarai\t1\n2\tたまご\tsakibarai\t1\n3\tチケリア\tsakibarai\t1\n4\tパンダ\tsakibarai\t1\n5\tチケットバディ\tsakibarai\t1\n6\t買取フェアリー\tsakibarai\t1\n7\tチケット縁-えにし-\tsakibarai\t1\n8\t買取コンチ\tsakibarai\t1\n9\tアーリーチケット\tsakibarai\t1\n10\tユニコーン\tsakibarai\t1\n11\tフォレスト-FOREST-\tsakibarai\t1\n12\tバイチケ\tsakibarai\t1\n13\tタートルチケット\tsakibarai\t1\n14\tリセチケット\tsakibarai\t1\n15\tチケットセンター\tsakibarai\t1\n16\tSHEEP TICKET-シープチケット-\tsakibarai\t1\n17\t和光クレジット\tcredit_card\t1\n18\tクイックマネープラス\tcredit_card\t1\n19\t即金キンタロウ\tcredit_card\t1\n20\tキャッツマネー\tcredit_card\t1\n21\tエニタイム\tcredit_card\t1\n22\tユーウォレット\tcredit_card\t1\n23\tオレンジチケット\tcredit_card\t1\n24\tプレミアム\tcredit_card\t1\n25\tオンラインキャッシュ\tcredit_card\t1\n26\tいいねクレジット\tcredit_card\t1\n30001\t先払い買取業者A\tsakibarai\t1\n30002\t先払い買取業者B\tsakibarai\t1\n30003\t現金化業者A\tcredit_card\t1\n30004\t現金化業者B\tcredit_card\t1\n30005\t先払い買取業者C\tsakibarai\t1\n",
+  "stderr": "",
+  "execution_time_ms": 1619
+}

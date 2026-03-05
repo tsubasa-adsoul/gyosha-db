@@ -1,0 +1,8 @@
+{
+  "query": "SELECT * FROM reviews LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT * FROM reviews LIMIT 5;",
+  "returncode": 1,
+  "logs": [
+    "ERROR 1146 (42S02) at line 1: Table '28xpcms9gf4ey4agpxaht4.reviews' doesn't exist"
+  ]
+}

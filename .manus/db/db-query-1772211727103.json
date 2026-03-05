@@ -1,0 +1,18 @@
+{
+  "query": "SELECT COUNT(*) as total, category FROM providers GROUP BY category;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT COUNT(*) as total, category FROM providers GROUP BY category;",
+  "rows": [
+    {
+      "total": "24",
+      "category": "sakibarai"
+    },
+    {
+      "total": "12",
+      "category": "credit_card"
+    }
+  ],
+  "messages": [],
+  "stdout": "total\tcategory\n24\tsakibarai\n12\tcredit_card\n",
+  "stderr": "",
+  "execution_time_ms": 1566
+}

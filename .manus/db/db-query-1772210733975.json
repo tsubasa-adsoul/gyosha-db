@@ -1,0 +1,14 @@
+{
+  "query": "SELECT COUNT(*) as total, COUNT(CASE WHEN isActive = 1 THEN 1 END) as active FROM providers;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT COUNT(*) as total, COUNT(CASE WHEN isActive = 1 THEN 1 END) as active FROM providers;",
+  "rows": [
+    {
+      "total": "31",
+      "active": "31"
+    }
+  ],
+  "messages": [],
+  "stdout": "total\tactive\n31\t31\n",
+  "stderr": "",
+  "execution_time_ms": 1721
+}

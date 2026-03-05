@@ -1,0 +1,40 @@
+{
+  "query": "SELECT id, name, slug, category FROM providers WHERE category = 'sakibarai' LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT id, name, slug, category FROM providers WHERE category = 'sakibarai' LIMIT 5;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "ROCKY-ロッキー-",
+      "slug": "rocky-ロッキー-1",
+      "category": "sakibarai"
+    },
+    {
+      "id": "2",
+      "name": "たまご",
+      "slug": "たまご-2",
+      "category": "sakibarai"
+    },
+    {
+      "id": "3",
+      "name": "チケリア",
+      "slug": "チケリア-3",
+      "category": "sakibarai"
+    },
+    {
+      "id": "4",
+      "name": "パンダ",
+      "slug": "パンダ-4",
+      "category": "sakibarai"
+    },
+    {
+      "id": "5",
+      "name": "チケットバディ",
+      "slug": "チケットバディ-5",
+      "category": "sakibarai"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tslug\tcategory\n1\tROCKY-ロッキー-\trocky-ロッキー-1\tsakibarai\n2\tたまご\tたまご-2\tsakibarai\n3\tチケリア\tチケリア-3\tsakibarai\n4\tパンダ\tパンダ-4\tsakibarai\n5\tチケットバディ\tチケットバディ-5\tsakibarai\n",
+  "stderr": "",
+  "execution_time_ms": 1623
+}

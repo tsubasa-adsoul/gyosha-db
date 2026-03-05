@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM providers WHERE id IN (SELECT id FROM (SELECT id FROM providers WHERE name IN ('チケリア', 'パンダ') ORDER BY id DESC LIMIT 2) AS t);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute DELETE FROM providers WHERE id IN (SELECT id FROM (SELECT id FROM providers WHERE name IN ('チケリア', 'パンダ') ORDER BY id DESC LIMIT 2) AS t);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1616
+}

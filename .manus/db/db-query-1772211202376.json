@@ -1,0 +1,25 @@
+{
+  "query": "SELECT DISTINCT affiliationTag FROM providers WHERE affiliationTag IS NOT NULL;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT DISTINCT affiliationTag FROM providers WHERE affiliationTag IS NOT NULL;",
+  "rows": [
+    {
+      "affiliationTag": "A"
+    },
+    {
+      "affiliationTag": "E"
+    },
+    {
+      "affiliationTag": "C"
+    },
+    {
+      "affiliationTag": "B"
+    },
+    {
+      "affiliationTag": "D"
+    }
+  ],
+  "messages": [],
+  "stdout": "affiliationTag\nA\nE\nC\nB\nD\n",
+  "stderr": "",
+  "execution_time_ms": 1648
+}

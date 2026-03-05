@@ -1,0 +1,35 @@
+{
+  "query": "SELECT id, name, affiliationTag FROM providers WHERE affiliationTag IS NOT NULL LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SELECT id, name, affiliationTag FROM providers WHERE affiliationTag IS NOT NULL LIMIT 10;",
+  "rows": [
+    {
+      "id": "30001",
+      "name": "先払い買取業者A",
+      "affiliationTag": "A"
+    },
+    {
+      "id": "30002",
+      "name": "先払い買取業者B",
+      "affiliationTag": "B"
+    },
+    {
+      "id": "30003",
+      "name": "現金化業者A",
+      "affiliationTag": "C"
+    },
+    {
+      "id": "30004",
+      "name": "現金化業者B",
+      "affiliationTag": "D"
+    },
+    {
+      "id": "30005",
+      "name": "先払い買取業者C",
+      "affiliationTag": "E"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\taffiliationTag\n30001\t先払い買取業者A\tA\n30002\t先払い買取業者B\tB\n30003\t現金化業者A\tC\n30004\t現金化業者B\tD\n30005\t先払い買取業者C\tE\n",
+  "stderr": "",
+  "execution_time_ms": 1669
+}

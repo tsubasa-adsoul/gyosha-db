@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS comments_5ch (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  providerId INT NOT NULL,\n  title VARCHAR(255),\n  content TEXT NOT NULL,\n  rating INT,\n  sentiment ENUM('positive', 'neutral', 'negative'),\n  threadTitle VARCHAR(255),\n  threadUrl TEXT,\n  postNumber VARCHAR(50),\n  posterName VARCHAR(100),\n  extractedAt TIMESTAMP NULL,\n  isVerified BOOLEAN DEFAULT FALSE,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute CREATE TABLE IF NOT EXISTS comments_5ch (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  providerId INT NOT NULL,\n  title VARCHAR(255),\n  content TEXT NOT NULL,\n  rating INT,\n  sentiment ENUM('positive', 'neutral', 'negative'),\n  threadTitle VARCHAR(255),\n  threadUrl TEXT,\n  postNumber VARCHAR(50),\n  posterName VARCHAR(100),\n  extractedAt TIMESTAMP NULL,\n  isVerified BOOLEAN DEFAULT FALSE,\n  createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n  updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1973
+}

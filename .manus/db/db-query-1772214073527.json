@@ -1,0 +1,22 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user iCqy3h8rS4UxPVc.root --database 28xPcmS9GF4ey4AGpxaHt4 --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_28xPcmS9GF4ey4AGpxaHt4": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_28xPcmS9GF4ey4AGpxaHt4": "click_logs"
+    },
+    {
+      "Tables_in_28xPcmS9GF4ey4AGpxaHt4": "providers"
+    },
+    {
+      "Tables_in_28xPcmS9GF4ey4AGpxaHt4": "users"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_28xPcmS9GF4ey4AGpxaHt4\n__drizzle_migrations\nclick_logs\nproviders\nusers\n",
+  "stderr": "",
+  "execution_time_ms": 1610
+}
